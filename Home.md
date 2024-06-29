@@ -7,7 +7,7 @@ Rotur is a cloudlink based standard for packet based communications in turbowarp
 ## Information:
 
 
-[How to Get Connected]()
+[How to Get Connected](https://github.com/RoturTW/documentation/wiki/Connecting-to-Rotur)
 
 [Packet Structure]()
 
