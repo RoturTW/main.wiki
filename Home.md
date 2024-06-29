@@ -5,7 +5,10 @@ Welcome to the rotur wiki!
 Rotur is a cloudlink based standard for packet based communications in turbowarp projects :P
 
 ## Sample Project
-(this project will be coming soon with a bunch of useful custom blocks to make handling communications between any project a breeze)
+
+### This is essentially the prefered documentation on how to use Rotur, since it can be used to figure out the system yourself
+[Download here](https://github.com/RoturTW/main/raw/main/Example%20Projects/Rotur_Example_Project.sb3)
+
 
 ## Information:
 
