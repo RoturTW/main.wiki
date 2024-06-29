@@ -28,14 +28,9 @@ The way that packets are structured on Rotur uses cloudlink as a base and passes
 ### The Client
 Handling incoming packets and sending packets can be kinda tricky so we set out a guide for the formatting and the blocks you need to put together for the best and most reliable client
 
-[Setting Up a client]()
-
+Its best to use the client from the example project at the top of this page
 ---
 ### Usernames
 A rotur designation is the way that a username is formatted to tell other clients, what system is being used by that user
 
 [Rotur Designations](https://github.com/RoturTW/documentation/main/Rotur-Designations)
-
----
-### Sending your first packet
-[Hello world]()
