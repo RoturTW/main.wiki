@@ -35,6 +35,6 @@ you should use ["roturTW"] in the connect to rooms block<br>
 
 This is a working connection script
 
-![block_29_06_2024-21_26_20](https://github.com/RoturTW/documentation/assets/92952823/e35a1cd7-e1ff-400e-8d56-d4059feb1c3d)
+![block_29_06_2024-22_48_06](https://github.com/RoturTW/documentation/assets/92952823/7975e06d-185a-4aa2-a163-b81d48d838cc)
 
 The base payload block will be the template for every packet you send, just add a few keys to it, this will be explained later in the packet structure section
