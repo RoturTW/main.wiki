@@ -20,5 +20,3 @@ If you just want to use the default cloudlink extension, it can be found below:
 
 These are supported on penguinmod, turbowarp, adacraft and epiques
 https://github.com/MikeDev101/cloudlink/tree/master/scratch
-
-## Sending the 
