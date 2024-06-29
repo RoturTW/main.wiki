@@ -18,8 +18,9 @@ Example:
 
 if i logged into originOS with the username Mist i might end up with the connection id of:
 
+```
 ori-Mist§afRs36sew
-
+```
 This is because the origin username system gives each client a unique string after their name, so that multiple logins of the same user can all be handled individually
 
 ## Designations list
