@@ -5,17 +5,18 @@
 If you haven't already, you should use the sample project that is linked to on the home page of the wiki, since it handles receiving and sending packets for you.
 
 ### What the raw packet data looks like
+
+### A packet you sent
 ```json
 {
     "cmd": "pmsg",
     "val": {
-        "username": "Mist§47dfab32e2",
         "client": {
-            "system": "originOS",
-            "version": "v5.0.7"
+            "system": "(name of the system you are using)",
+            "version": "(version of the system you are using)"
         },
-        "target": "ed0cf7e1e6c4fb62b4a1a1156c000372",
-        "payload": "Hello world"
+        "target": "(this is the 'port' that you want to send to)",
+        "payload": "(the data that you are sending to the port)"
     },
     "id": "(username to send the packet to)"
 }
@@ -28,11 +29,12 @@ If you haven't already, you should use the sample project that is linked to on t
     "cmd": "pmsg",
     "val": {
         "client": {
-            "system": "()",
-            "version": ""
+            "system": "(name of the system they are using)",
+            "version": "(version of the system they are using)"
         },
-        "target": "",
-        "payload": ""
+        "target": "(this contains the port that the message is targeted at on your client)",
+        "source": "(this contains the port that the message was sent from)"
+        "payload": "(the data you received from the port)"
     },
     "origin": {
         "id": "(connection id)",
