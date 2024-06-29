@@ -20,3 +20,21 @@ If you just want to use the default cloudlink extension, it can be found below:
 
 These are supported on penguinmod, turbowarp, adacraft and epiques
 https://github.com/MikeDev101/cloudlink/tree/master/scratch
+
+## Connect to the right server
+
+You should connect to "wss://rotur.mistium.com"<br>
+![block_29_06_2024-21_27_37](https://github.com/RoturTW/documentation/assets/92952823/1f5d4fdf-1ddb-4ecd-9b2d-35e6cfa0f611)
+
+## What room should I use?
+
+you should use ["roturTW"] in the connect to rooms block<br>
+![block_29_06_2024-21_27_49](https://github.com/RoturTW/documentation/assets/92952823/eea9f7d1-d657-4df5-84d1-8b3e07291a38)
+
+## Example code
+
+This is a working connection script
+
+![block_29_06_2024-21_26_20](https://github.com/RoturTW/documentation/assets/92952823/e35a1cd7-e1ff-400e-8d56-d4059feb1c3d)
+
+The base payload block will be the template for every packet you send, just add a few keys to it, this will be explained later in the packet structure section
