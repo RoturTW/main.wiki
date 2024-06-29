@@ -15,14 +15,14 @@ Rotur is a cloudlink based standard for packet based communications in turbowarp
 ### Setup
 This is for the initial setup of Rotur
 
-[How to Get Connected](https://github.com/RoturTW/documentation/wiki/Connecting-to-Rotur)
+[How to Get Connected](https://github.com/RoturTW/documentation/main/Connecting-to-Rotur)
 
 ---
 
 ### Packets
 The way that packets are structured on Rotur uses cloudlink as a base and passes more information between clients about the connection and about the user thats connected as well as allowing more specific targeting of packets within the project using a "port" targeting system.
 
-[Packet Structure](https://github.com/RoturTW/wiki/wiki/Packet-Structure)
+[Packet Structure](https://github.com/RoturTW/wiki/main/Packet-Structure)
 
 ---
 ### The Client
@@ -34,7 +34,7 @@ Handling incoming packets and sending packets can be kinda tricky so we set out 
 ### Usernames
 A rotur designation is the way that a username is formatted to tell other clients, what system is being used by that user
 
-[Rotur Designations](https://github.com/RoturTW/documentation/wiki/Rotur-Designations)
+[Rotur Designations](https://github.com/RoturTW/documentation/main/Rotur-Designations)
 
 ---
 ### Sending your first packet
