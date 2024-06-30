@@ -22,7 +22,7 @@ This is for the initial setup of Rotur
 ### Packets
 The way that packets are structured on Rotur uses cloudlink as a base and passes more information between clients about the connection and about the user thats connected as well as allowing more specific targeting of packets within the project using a "port" targeting system.
 
-[Packet Structure](https://github.com/RoturTW/wiki/main/Packet-Structure)
+[Packet Structure](https://github.com/RoturTW/main/wiki/Packet-Structure)
 
 ---
 ### The Client
