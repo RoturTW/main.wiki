@@ -56,6 +56,8 @@ This is because the origin username system gives each client a unique string aft
 
 - `ori` - [originOS](https://origin.mistium.com)
 
+# Partially supported
+
 - `crl` - [Constellinux](https://github.com/ThatBeaverDev/Constellinux)
 
 # Not Implemented Into System Yet:
