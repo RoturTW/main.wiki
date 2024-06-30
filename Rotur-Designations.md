@@ -31,3 +31,5 @@ This is because the origin username system gives each client a unique string aft
 - `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
 
 - `crl` - [Constellinux](https://github.com/ThatBeaverDev/Constellinux)
+
+- `nva` - [novaOS](https://adthoughtsglobal.github.io/Nova-OS/)
