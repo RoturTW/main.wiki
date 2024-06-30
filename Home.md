@@ -15,7 +15,7 @@ Rotur is a cloudlink based standard for packet based communications in turbowarp
 ### Setup
 This is for the initial setup of Rotur
 
-[How to Get Connected](https://github.com/RoturTW/documentation/main/Connecting-to-Rotur)
+[How to Get Connected](https://github.com/RoturTW/main/wiki/Connecting-to-Rotur)
 
 ---
 
