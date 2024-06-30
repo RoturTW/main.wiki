@@ -33,4 +33,4 @@ Its best to use the client from the example project at the top of this page
 ### Usernames
 A rotur designation is the way that a username is formatted to tell other clients, what system is being used by that user
 
-[Rotur Designations](https://github.com/RoturTW/documentation/main/Rotur-Designations)
+[Rotur Designations](https://github.com/RoturTW/main/wiki/Rotur-Designations)
