@@ -10,6 +10,30 @@ So that clients can tell from the username what system a user is using.
 
 Just put in a github issue to say to add it and ill put it below, please dont use a designation that already exists as it could break things
 
+## What can I do with designations?
+
+Using the sample project, (found [here](https://github.com/RoturTW/main/raw/main/Example%20Projects/Rotur_Example_Project.sb3)) you can do a couple cool things using designations
+
+## Blocks that let you do cool stuff with designations
+
+Find all users connected on a specific designation
+
+![Screenshot 2024-06-30 at 10 31 11](https://github.com/RoturTW/main/assets/92952823/678f7061-4a6b-488b-82d1-f0507dfb5adb)
+
+---
+
+Find if a user is connected with a specific designation
+
+![Screenshot 2024-06-30 at 10 33 15](https://github.com/RoturTW/main/assets/92952823/f8fca373-af8e-4df1-a919-531f30f46b18)
+
+---
+
+Find if a user is connected without needing a designation
+
+![Screenshot 2024-06-30 at 10 33 39](https://github.com/RoturTW/main/assets/92952823/6149dfc5-c79f-4b68-aada-2b6de0fbd8fd)
+
+---
+
 ## What is the format for a username?
 
 [designation]-[username]
