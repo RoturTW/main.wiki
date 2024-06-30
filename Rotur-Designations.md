@@ -60,9 +60,9 @@ This is because the origin username system gives each client a unique string aft
 
 - `crl` - [Constellinux](https://github.com/ThatBeaverDev/Constellinux)
 
-# Not Implemented Into System Yet:
-
 - `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
+
+# Not Implemented Into System Yet:
 
 - `nva` - [novaOS](https://adthoughtsglobal.github.io/Nova-OS/)
 
