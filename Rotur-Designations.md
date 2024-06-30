@@ -24,8 +24,11 @@ ori-Mist§afRs36sew
 This is because the origin username system gives each client a unique string after their name, so that multiple logins of the same user can all be handled individually
 
 ## Designations list
+# Implemented Into System Now:
 
+- None.
 
+# Not Implemented Into System Yet:
 - `ori` - [originOS](https://origin.mistium.com)
 
 - `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
