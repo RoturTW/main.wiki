@@ -61,3 +61,5 @@ This is because the origin username system gives each client a unique string aft
 - `crl` - [Constellinux](https://github.com/ThatBeaverDev/Constellinux)
 
 - `nva` - [novaOS](https://adthoughtsglobal.github.io/Nova-OS/)
+
+- `nos` - [NothingOS](https://github.com/JustN00ne/NothingOS)
