@@ -28,4 +28,6 @@ This is because the origin username system gives each client a unique string aft
 
 - `ori` - [originOS](https://origin.mistium.com)
 
-- `flf` - flufiOS
+- `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
+
+- `crl` - [Constellinux](https://github.com/ThatBeaverDev/Constellinux)
