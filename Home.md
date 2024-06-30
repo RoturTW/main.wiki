@@ -2,7 +2,7 @@ Welcome to the rotur wiki!
 
 ## What is rotur?
 
-Rotur is a cloudlink based standard for packet based communications in turbowarp projects :P
+Rotur is a cloudlink based standard for packet based communications in turbowarp projects, Generally for Turbowarp-Based OSes, for SSH.
 
 ## Sample Project
 
