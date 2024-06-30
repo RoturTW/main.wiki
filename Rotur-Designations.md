@@ -54,6 +54,8 @@ This is because the origin username system gives each client a unique string aft
 
 - `ori` - [originOS](https://origin.mistium.com)
 
+- `rtr` - The designation used for rotur projects, such as the example project
+
 # Not Implemented Into System Yet:
 
 - `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
