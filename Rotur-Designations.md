@@ -50,13 +50,11 @@ This is because the origin username system gives each client a unique string aft
 ## Designations list
 # Implemented Into System Now:
 
-- None.
-
-# Not Implemented Into System Yet:
-
 - `sys` - This is reserved for servers and systems
 
 - `ori` - [originOS](https://origin.mistium.com)
+
+# Not Implemented Into System Yet:
 
 - `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
 
