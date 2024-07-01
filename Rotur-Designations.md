@@ -56,13 +56,13 @@ This is because the origin username system gives each client a unique string aft
 
 - `ori` - [originOS](https://origin.mistium.com)
 
+- `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
+
 # Partially supported:
 
 - `crl` - [Constellinux](https://github.com/ThatBeaverDev/Constellinux)
 
 - `nov` - [novaOS](https://adthoughtsglobal.github.io/Nova-OS/)
-
-- `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
 
 # Not Implemented Into System Yet:
 
