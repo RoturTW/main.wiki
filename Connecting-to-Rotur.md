@@ -4,7 +4,7 @@ Connecting to Rotur is incredibly easy using the rotur extension, simply run the
 
 ![block_26_07_2024-22_59_37](https://github.com/user-attachments/assets/7056b35a-3f19-4ac9-8c26-942ce9e1492d)
 
-You can find the Rotur extension here: https://extensions.mistium.com/
+You can find the Rotur extension on my gallery here: https://extensions.mistium.com/
 
 # Connecting using cloudlink
 
