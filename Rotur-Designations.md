@@ -12,7 +12,7 @@ Just put in a github issue to say to add it and ill put it below, please dont us
 
 ## What can I do with designations?
 
-Using the sample project, (found [here](https://github.com/RoturTW/main/raw/main/Example%20Projects/Rotur_Example_Project.sb3)) you can do a couple cool things using designations
+Using the sample project, (found [here](https://raw.githubusercontent.com/RoturTW/main/main/Implementations/SCRATCH/Rotur_Example_Project.sb3)) you can do a couple cool things using designations
 
 ## Blocks that let you do cool stuff with designations
 
