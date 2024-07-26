@@ -1,6 +1,14 @@
-## Connecting
+# Connecting with the extension!
 
-Connecting to Rotur is pretty easy
+Connecting to Rotur is incredibly easy using the rotur extension, simply run the blocks below
+
+![block_26_07_2024-22_59_37](https://github.com/user-attachments/assets/7056b35a-3f19-4ac9-8c26-942ce9e1492d)
+
+You can find the Rotur extension here: https://extensions.mistium.com/
+
+# Connecting using cloudlink
+
+Connecting to Rotur with cloudlink is significantly harder
 
 You will need the cloudlink extension
 
