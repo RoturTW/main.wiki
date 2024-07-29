@@ -64,6 +64,6 @@ This is because the origin username system gives each client a unique string aft
 
 # Not Implemented Into System Yet:
 
-- `nos` - [NothingOS](https://github.com/JustN00ne/NothingOS)
+- `ove` - [NothingOS](https://github.com/JustN00ne/NothingOS)
 
 - `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
