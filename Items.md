@@ -17,4 +17,4 @@ If you have the roturV4, you can just click the "Items Created By Me" reporter
 
 ## Deleting one of your items
 
-If any user owns your item, it cannot be deleted
+Just use the "delete item by id" reporter in roturV4
