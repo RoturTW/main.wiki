@@ -11,6 +11,12 @@ When you make an item, it has to be worth at least 10 credits
 ### Maximum Price
 When you make an item, it has to be worth less than 15,000 credits
 
+### Length Limits
+
+Name: 50 characters
+Description: 500 characters
+Data: 200,000 characters
+
 ## Viewing your items
 
 If you have the roturV4, you can just click the "Items Created By Me" reporter
