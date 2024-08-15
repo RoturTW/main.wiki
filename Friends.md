@@ -18,6 +18,8 @@ This simply means you haven't logged in yet, When you do login, it will show a l
 ![block_15_08_2024-12_37_16](https://github.com/user-attachments/assets/e449b778-0f44-4057-9000-ba9ebd5359c8)
 
 This returns an array of all the usernames of people in your friends list
+
+Example:
 ```js
 [
   "wow"
@@ -62,3 +64,47 @@ Attempted to send a friend request to an account that doesn't exist
 Attempted to friend request yourself
 "You Need Other Friends :/"
 ```
+
+## When Request Received
+![block_15_08_2024-12_56_00](https://github.com/user-attachments/assets/bb9f023d-c133-4da8-80de-732681ce711e)
+
+This event block will fire whenever someone else sends you a friend request
+
+## When Request Accepted
+![block_15_08_2024-12_56_37](https://github.com/user-attachments/assets/263c1acc-d6da-4f71-a73a-4b94a1c7b2a4)
+
+This event block will fire whenever someone accepts one of your friend requests
+
+## Get Requests
+![block_15_08_2024-12_57_13](https://github.com/user-attachments/assets/c839af93-1efe-4636-bdda-a2c6963ad8df)
+
+This block returns an array of the incoming friend requests to your account
+
+Example:
+```js
+[
+  "constellinux"
+]
+```
+
+## Friend Status
+
+![block_15_08_2024-12_58_15](https://github.com/user-attachments/assets/6bd39e25-47eb-4419-91f2-e38bfb4f44ef)
+
+Put the username of someone in this block and it can output a few different things:
+
+```
+When you are friends with someone
+"Friend"
+
+When you have a request from someone
+"Requested"
+
+Otherwise
+"Not Friend"
+```
+
+## Friend Count
+![block_15_08_2024-13_00_41](https://github.com/user-attachments/assets/77f32a72-3125-40ef-9b06-65debfedcdd1)
+
+This block simply tells you how many friends that you have
