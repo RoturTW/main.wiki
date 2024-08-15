@@ -58,6 +58,7 @@ An example response for this block is below:
     "from":"temp"
   }
 }
+```
 
 # Delete Mail
 ![block_15_08_2024-02_23_32](https://github.com/user-attachments/assets/5f437444-d002-4a29-8a54-cfb94d0a9f99)
