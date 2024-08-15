@@ -18,19 +18,27 @@ Using the sample project, (found [here](https://raw.githubusercontent.com/RoturT
 
 Find all users connected on a specific designation
 
-![Screenshot 2024-06-30 at 10 31 11](https://github.com/RoturTW/main/assets/92952823/678f7061-4a6b-488b-82d1-f0507dfb5adb)
+![block_15_08_2024-02_49_53](https://github.com/user-attachments/assets/6f394c01-b463-4b68-9cbe-b9f6e2151c07)
 
 ---
 
 Find if a user is connected with a specific designation
 
-![Screenshot 2024-06-30 at 10 33 15](https://github.com/RoturTW/main/assets/92952823/f8fca373-af8e-4df1-a919-531f30f46b18)
+![block_15_08_2024-02_58_50](https://github.com/user-attachments/assets/09350004-cb6b-4140-af8d-7cc8650f66a5)
+
 
 ---
 
 Find if a user is connected without needing a designation
 
-![Screenshot 2024-06-30 at 10 33 39](https://github.com/RoturTW/main/assets/92952823/6149dfc5-c79f-4b68-aada-2b6de0fbd8fd)
+![block_15_08_2024-03_01_20](https://github.com/user-attachments/assets/fff82e49-81b6-4dd9-9c51-fc542973fbff)
+
+
+---
+
+Find all connections that are logged into a specific username
+
+![block_15_08_2024-02_50_15](https://github.com/user-attachments/assets/e8a0894f-ce47-4f63-8a08-ef31e84ad3c1)
 
 ---
 
