@@ -41,3 +41,31 @@ Here is an example of some mail:
   }
 ]
 ```
+
+## Get Body 
+
+![block_15_08_2024-02_21_16](https://github.com/user-attachments/assets/36d7b6db-9cc5-44d5-ad3b-2659c8b83bcf)
+
+This block is how you actually read the Rmails, it returns the Rmail body at a specific index of the mail list array
+
+An example response for this block is below:
+```js
+{
+  "body":"Message",
+  "info":{
+    "title":"Subject",
+    "recipient":"user",
+    "timestamp":1723684583612,
+    "from":"temp"
+  }
+}
+
+## Delete Mail
+![block_15_08_2024-02_23_32](https://github.com/user-attachments/assets/5f437444-d002-4a29-8a54-cfb94d0a9f99)
+
+This block works the same as the `get body` reporter, except it will delete an Rmail from your account and shift the rest along
+
+## Delete all Mail
+![block_15_08_2024-02_24_46](https://github.com/user-attachments/assets/d550801f-4237-4767-8a51-2539240823c2)
+
+This block will entirely clear your account of all Rmails
