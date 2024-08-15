@@ -13,6 +13,7 @@ system         - (read only) A string of the operating system that the account w
 pfp            - A url to the user's profile picture
 accent         - A colour hex code of the user's prefered accent
 onboot         - An array of apps to open when the user logs in
+theme          - An object of colours, allows user customisation, default is this: {"primary":"#222","secondary":"#555","tertiary":"#777","text":"#fff","background":"#050505"}
 ```
 
 ## SYS keys
