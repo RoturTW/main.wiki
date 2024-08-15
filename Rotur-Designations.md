@@ -66,7 +66,7 @@ This is because the origin username system gives each client a unique string aft
 
 # Partially supported:
 
-- `crl` - [Constellinux](https://github.com/ThatBeaverDev/Constellinux)
+- `crl` - [Constellinux](https://github.com/Constellinux/Constellinux)
 
 - `nov` - [novaOS](https://adthoughtsglobal.github.io/Nova-OS/)
 
