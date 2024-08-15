@@ -53,7 +53,7 @@ if i logged into originOS with the username Mist i might end up with the connect
 ```
 ori-Mist§afRs36sew
 ```
-This is because the origin username system gives each client a unique string after their name, so that multiple logins of the same user can all be handled individually
+This is because the origin username system gives each client a unique string after their name, so that multiple logins of the same user can all be handled individually, rotur also handles this for you, the same way that originOS does
 
 ## Designations list
 # Implemented Into System Now:
