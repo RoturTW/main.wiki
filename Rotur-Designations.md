@@ -53,7 +53,7 @@ if i logged into originOS with the username Mist i might end up with the connect
 ```
 ori-Mist§afRs36sew
 ```
-This is because the origin username system gives each client a unique string after their name, so that multiple logins of the same user can all be handled individually, rotur also handles this for you, the same way that originOS does
+This is because the rotur username system gives each client a unique string after their name, so that multiple logins of the same user can all be handled individually. Rotur will handle this for you. to send a message to someone, get all clients on that username and to get the oldest (the standard for who to message) get the first item in the array.
 
 ## Designations list
 # Implemented Into System Now:
