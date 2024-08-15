@@ -6,7 +6,11 @@ Connecting to Rotur is incredibly easy using the rotur extension, simply run the
 
 You can find the Rotur extension on my gallery here: https://extensions.mistium.com/
 
-# Connecting using cloudlink
+---
+
+
+
+# Connecting using cloudlink (less efficient)
 
 Connecting to Rotur with cloudlink is significantly harder
 
