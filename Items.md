@@ -1,44 +1,37 @@
-# Rotur items
+# Create Item
+![block_15_08_2024-02_42_20](https://github.com/user-attachments/assets/aff15245-85e8-47fb-91b8-c6e6d73881bd)
 
-## Creating an item
-
-### Price Tax
+## Price Tax
 When you make an item, it costs you 10% of the cost you register it as, if you make a new item that costs 100 credits, it will charge you 10 credits to make that item
 
-### Minimum Price
-When you make an item, it has to be worth at least 10 credits
+Conditions:
+```
+The price must be between 10 and 15000 (inclusive)
 
-### Maximum Price
-When you make an item, it has to be worth less than 15,000 credits
+The name must not be longer than 50 characters
 
-### Length Limits
+The description must not be longer than 500 characters
 
-Name: 50 characters
+The actual data for the item must not be longer than 200,000 characters
+```
 
-Description: 500 characters
-
-Data: 200,000 characters
-
-![Screenshot 2024-08-15 at 01 37 07](https://github.com/user-attachments/assets/30829268-79d0-4e6f-94ac-db9e3b50f5f6)
+# Updating an item
+![block_15_08_2024-02_42_53](https://github.com/user-attachments/assets/58aa63a9-12de-4335-9ca8-fdb27b85447e)
 
 
-## Updating an item
+When you update an item all the same limits as when you create an item apply.
 
-When you update an item, using this block:<br>
-![Screenshot 2024-08-15 at 01 02 15](https://github.com/user-attachments/assets/9b443c65-d390-424e-83f3-172790a2ba60)
+If you update the price of an item, you will be charged 10% of that new price
 
-All the same limits as when you create an item apply.
+# My Items
 
-If you update the price of an item, you will be charged 10% of that price
-
-## Viewing your items
+![block_15_08_2024-02_41_12](https://github.com/user-attachments/assets/58d341b2-f359-489b-ab0e-0fe2a50daa5c)
 
 If you have the roturV4, you can just click the "Items Created By Me" reporter
-![Screenshot 2024-08-15 at 01 36 19](https://github.com/user-attachments/assets/a00bdca7-baf6-4e3c-9788-a2211b18fa6a)
 
-## Deleting one of your items
+# Delete Item
+
+![block_15_08_2024-02_41_51](https://github.com/user-attachments/assets/0e56fe85-cf09-40c9-8ba6-b7a85152a0e6)
 
 Just use the "delete item by id" reporter in roturV4
 Enter the id of one of the items you have created
-
-![Screenshot 2024-08-15 at 01 36 33](https://github.com/user-attachments/assets/36196a02-9981-4857-abfd-3939b9d14feb)
