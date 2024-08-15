@@ -4,8 +4,6 @@ Rmail allows for any project to have access to a working emails system!
 
 You could make your own email client, integrate emails into your own os, or just mess around :P
 
-![Screenshot 2024-08-15 at 02 13 41](https://github.com/user-attachments/assets/89a76eb0-e81c-48f5-8add-1c59eb177e1d)
-
 ## When recieved
 ![block_15_08_2024-02_14_09](https://github.com/user-attachments/assets/d4a4d88c-1051-49ed-a89b-f987d2165828)
 
