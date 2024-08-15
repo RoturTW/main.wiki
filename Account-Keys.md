@@ -1,0 +1,33 @@
+# Account Keys
+
+The user account is the primary focus of rotur, where you can set and retrieve all user information.
+
+All user accounts will have the following keys that you can access:
+## Main Keys
+```
+username       - (read only) The name of the user
+created        - (read only) A unix timestamp of when the account was created
+last_login     - (read only) A unix timestamp of when the user last logged in
+max_size       - (read only) An integer of the maximum number of characters that can be stored of ofsf data in this account
+system         - (read only) A string of the operating system that the account was created with
+pfp            - A url to the user's profile picture
+accent         - A colour hex code of the user's prefered accent
+onboot         - An array of apps to open when the user logs in
+```
+
+## SYS keys
+All of the below are not writable using the "set [key] to [value]" reporter
+```
+sys.requests   - An array of all incoming friend requests
+sys.friends    - An array of usernames that are friends with you
+sys.items      - An array of item ids that the user has made
+sys.purchases  - An array of item ids that the user has bought or made
+sys.currency   - An integer of the amount of credits a user has
+```
+
+# Set a key
+
+When you set a key, it has to send a request to the server so this might not complete instantly
+
+If a key is read only, you will get this response:<br>
+![Screenshot 2024-08-15 at 01 56 37](https://github.com/user-attachments/assets/f9bcf9dd-5d14-4f09-948d-ca46ab1fe528)
