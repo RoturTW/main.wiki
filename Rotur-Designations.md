@@ -48,7 +48,7 @@ Find all connections that are logged into a specific username
 
 Example:
 
-if i logged into originOS with the username Mist i might end up with the connection id of:
+if you logged into originOS with the username Mist i might end up with the connection id of:
 
 ```
 ori-Mist§afRs36sew
