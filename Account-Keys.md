@@ -1,9 +1,7 @@
-# Account Keys
-
 The user account is the primary focus of rotur, where you can set and retrieve all user information.
 
 All user accounts will have the following keys that you can access:
-## Main Keys
+# Main Keys
 ```
 username       - (read only) The name of the user
 created        - (read only) A unix timestamp of when the account was created
@@ -16,7 +14,7 @@ onboot         - An array of apps to open when the user logs in
 theme          - An object of colours, allows user customisation, default is this: {"primary":"#222","secondary":"#555","tertiary":"#777","text":"#fff","background":"#050505"}
 ```
 
-## SYS keys
+# SYS keys
 All of the below are not writable using the "set [key] to [value]" reporter
 ```
 sys.requests   - An array of all incoming friend requests
