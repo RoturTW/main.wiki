@@ -6,6 +6,7 @@ Connecting to Rotur is incredibly easy using the rotur extension, simply run the
 
 You can find the Rotur extension on my gallery here: https://extensions.mistium.com/
 
+Version 4, (which most of the docs are for, is only available in the originOS or the Rotur discord server)
 ---
 
 
