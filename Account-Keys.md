@@ -31,3 +31,19 @@ When you set a key, it has to send a request to the server so this might not com
 
 If a key is read only, you will get this response:<br>
 ![Screenshot 2024-08-15 at 01 56 37](https://github.com/user-attachments/assets/f9bcf9dd-5d14-4f09-948d-ca46ab1fe528)
+
+The max length for a value is 1000
+
+The max length for a key is 20
+
+If the data you try to write to the key is too big, it will give this response:<br>
+![Screenshot 2024-08-15 at 02 03 54](https://github.com/user-attachments/assets/c96fc7a5-8db1-4569-b876-90b08f08cb58)
+
+If the key itself is too long, you will get this response:<br>
+![Screenshot 2024-08-15 at 02 00 59](https://github.com/user-attachments/assets/daeb8c25-d56d-4dc3-b8a8-72307873ca5e)
+
+If the key is updated successfully you will get this response:<br>
+![Screenshot 2024-08-15 at 02 03 41](https://github.com/user-attachments/assets/928922ba-a31d-4493-94c7-161947d041e6)
+
+If the key you updated makes the account go over it's maximum key storage of 50,000 characters, you will get this response:<br>
+![image](https://github.com/user-attachments/assets/b0b3c722-cbb5-48da-866a-5812ed977545)
