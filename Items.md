@@ -5,7 +5,7 @@
 When you make an item, it costs you 10% of the cost you register it as, if you make a new item that costs 100 credits, it will charge you 10 credits to make that item
 
 ## Sales
-When you sell an item, you will receive 80% of the price you set. 10% of it being burned and 10% going to the owner of the operating system that the purchase was made using.
+When you sell an item, you will receive 80% of the price you set. 10% of it being burned and 10% going to the owner of the operating system that the purchase was made on.
 
 ## Conditions
 ```
