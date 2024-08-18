@@ -70,8 +70,8 @@ This is because the rotur username system gives each client a unique string afte
 
 - `nov` - [novaOS](https://adthoughtsglobal.github.io/Nova-OS/)
 
+- `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
+
 # Not Implemented Into System Yet:
 
 - `ove` - [OliveOS (formerly NothingOS)](https://github.com/JustN00ne/NothingOS)
-
-- `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
