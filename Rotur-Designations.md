@@ -72,6 +72,8 @@ This is because the rotur username system gives each client a unique string afte
 
 - `flf` - [flufiOS](https://github.com/ThePandaDever/Flufi-OS)
 
+- `ove` - [OliveOS (formerly NothingOS)](https://github.com/JustN00ne/NothingOS)
+
 # Not Implemented Into System Yet:
 
-- `ove` - [OliveOS (formerly NothingOS)](https://github.com/JustN00ne/NothingOS)
+none
