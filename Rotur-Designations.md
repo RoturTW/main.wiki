@@ -74,6 +74,8 @@ This is because the rotur username system gives each client a unique string afte
 
 - `ove` - [OliveOS (formerly NothingOS)](https://github.com/JustN00ne/NothingOS)
 
+- `shi` - [shimaOS]()
+
 # Not Implemented Into System Yet:
 
 none
