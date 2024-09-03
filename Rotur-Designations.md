@@ -1,6 +1,6 @@
 ## What is a rotur designation
 
-Rotur designations are a small 3 letter string at the start of a username and it required for any Rotur client to communicate with you
+Rotur designations are a small 3 letter string at the start of a username that is required for any Rotur client to communicate with you
 
 ## Why use a designation?
 
