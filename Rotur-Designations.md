@@ -76,6 +76,8 @@ This is because the rotur username system gives each client a unique string afte
 
 - `shi` - [shimaOS]()
 
+- `clk` - [Chainlink](https://github.com/simon-esp/ChainLink)
+
 # Not Implemented Into System Yet:
 
 none
