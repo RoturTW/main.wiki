@@ -46,3 +46,5 @@ If the key is updated successfully you will get this response:<br>
 
 If the key you updated makes the account go over it's maximum key storage of 25,000 characters, you will get this response:<br>
 ![image](https://github.com/user-attachments/assets/b0b3c722-cbb5-48da-866a-5812ed977545)
+
+It is recommended that you use the storage apis for all data storage. Account keys for simply for user preferences.
