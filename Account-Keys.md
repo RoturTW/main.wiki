@@ -44,5 +44,5 @@ If the key itself is too long, you will get this response:<br>
 If the key is updated successfully you will get this response:<br>
 ![Screenshot 2024-08-15 at 02 03 41](https://github.com/user-attachments/assets/928922ba-a31d-4493-94c7-161947d041e6)
 
-If the key you updated makes the account go over it's maximum key storage of 50,000 characters, you will get this response:<br>
+If the key you updated makes the account go over it's maximum key storage of 25,000 characters, you will get this response:<br>
 ![image](https://github.com/user-attachments/assets/b0b3c722-cbb5-48da-866a-5812ed977545)
