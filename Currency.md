@@ -1,6 +1,6 @@
 The Currency system in rotur is simple and intuitive.
 
-Every day that a user logs in, they gain 5 credits that they can send to any other user or buy items with.
+Every day that a user logs in, they gain 1 credit that they can send to any other user or buy items with.
 
 # Get Balance
 
