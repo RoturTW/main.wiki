@@ -9,7 +9,7 @@ When you sell an item, you will receive 80% of the price you set. 10% of it bein
 
 ## Conditions
 ```
-The price must be between 10 and 15000 (inclusive)
+The price must be between 1 and 5000 (inclusive)
 
 The name must not be longer than 50 characters
 
