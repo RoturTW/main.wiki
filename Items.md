@@ -2,7 +2,7 @@
 ![block_15_08_2024-02_42_20](https://github.com/user-attachments/assets/aff15245-85e8-47fb-91b8-c6e6d73881bd)
 
 ## Price Tax
-When you make an item, it costs you 10% of the cost you register it as, if you make a new item that costs 100 credits, it will charge you 10 credits to make that item
+When you make an item, it charges you 10% of the cost you register it as, if you make a new item that costs 100 credits, it will charge you 10 credits to make that item
 
 ## Sales
 When you sell an item, you will receive 80% of the price you set. 10% of it being burned and 10% going to the owner of the operating system that the purchase was made on.
